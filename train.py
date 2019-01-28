@@ -82,7 +82,7 @@ def main(args):
     image_size = np.asarray([224,224])
     nlabels=2
     nlabels_initial = 2
-    architecture_mods = args.incremental_level
+    architecture_mods = args.increment_level
 
 
     if not exp_type in allowed_experiment_types:
