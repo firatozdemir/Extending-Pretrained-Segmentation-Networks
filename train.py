@@ -89,6 +89,7 @@ def main(args):
         logging.error('Method name %s is not in allowed experiment types: %s' % (exp_type, allowed_experiment_types))
     if architecture_mods == 'default':
         increment_ind = -1
+        raise AssertionError('This demo is not built for default UNet configuration. For compared conventional methods, set "architecture_mods" to 0')
     else:
         increment_ind = int(architecture_mods)
         if increment_ind > 1:
