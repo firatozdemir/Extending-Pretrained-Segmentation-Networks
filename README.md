@@ -4,6 +4,8 @@ Class-incremental learning for segmentation in a lifelong learning scenario.
 
 The code here implements the work proposed by Ozdemir et. al. on class-incremental learning for segmentation. 
 
+Currently, the workflow is being refactored to benefit from TF 1.12 (mainly migration to tensorflow.keras). Please report any issues/bugs! 
+
 # LwfSeg/AeiSeg
 If you use this repository, please consider referring to the following paper:
 ```
