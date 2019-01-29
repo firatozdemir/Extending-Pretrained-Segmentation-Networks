@@ -16,6 +16,8 @@ import external.background_generator
 import external.image_utils
 
 def main(args):
+    if tf.__version__[:4] != '1.12':
+        logging.warning('Warning, your TF version %s is different than 1.12' % (tf.__version__))
     allowed_experiment_types = ['lwfseg', 'aeiseg']
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(message)s')
     parser = argparse.ArgumentParser()
