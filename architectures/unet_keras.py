@@ -140,6 +140,8 @@ class UNet_keras:
         conv5_1 = self.conv2d(nf=nf * (2 ** 4), name='conv5_1', input=drop_0)
         conv5_2 = self.conv2d(nf=nf * (2 ** 4), name='conv5_2', input=conv5_1)
 
+        self.abstraction_layer = conv5_2
+
         drop_1 = krs.layers.SpatialDropout2D(rate=drop_rate)(conv5_2)
         upconv4 = self.conv2dtranspose(nf=nf * (2 ** 4), name='upconv4', input=drop_1)
         concat4 = krs.layers.Concatenate(axis=3)([upconv4, conv4_2])
