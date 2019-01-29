@@ -18,8 +18,9 @@ Currently, the workflow is being refactored to benefit from TF 1.12 (mainly migr
 ## Experiment Configurations
 
 - Please refer to expected function arguments via 
->> train.py --help
->> compute_surrogate_targets.py --help
+> python train.py --help  
+
+> python compute_surrogate_targets.py --help  
 - Additional hand-set parameters can be found inside the scripts.
 
 ## Citation
