@@ -1,13 +1,33 @@
-# Extending Pretrained Networks for Segmentation
-
+# Extending Pretrained Segmentation Networks with Additional Anatomical Structures
 Class-incremental learning for segmentation in a lifelong learning scenario. 
 
 The code here implements the work proposed by Ozdemir et. al. on class-incremental learning for segmentation. 
 
 Currently, the workflow is being refactored to benefit from TF 1.12 (mainly migration to tensorflow.keras). Please report any issues/bugs! 
 
-# LwfSeg/AeiSeg
+
+## Prerequisites
+
+- Python (>=3.3), NumPy (1.15.x), h5py, opencv-python
+- Tensorflow(>=1.12.0)
+
+## Data I/O
+
+- Script expects data input in forms of HDF5 files. In order to reproduce experiments with the least amount of overhead, one needs to download SKI10 dataset and generate HDF5 container with resized volumes for training. 
+
+## Experiment Configurations
+
+- Please refer to expected function arguments via 
+>> train.py --help
+>> compute_surrogate_targets.py --help
+- Additional hand-set parameters can be found inside the scripts.
+
+## Citation
+
 If you use this repository, please consider referring to the following paper:
+
+### LwfSeg/AeiSeg
+
 ```
 @article{ozdemir2018extending,
   title={Extending Pretrained Segmentation Networks with Additional Anatomical Structures},
@@ -16,8 +36,8 @@ If you use this repository, please consider referring to the following paper:
   year={2018}
 }
 ```
-# CoRiSeg
-If you use this repository, please consider referring to the following paper:
+### CoRiSeg
+
 ```
 @InProceedings{ozdemir2018learn,
 author="Ozdemir, Firat
